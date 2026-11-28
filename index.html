@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- Agar ukuran pas dengan layar HP -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertanyaan Spesial</title>
+    <style>
+        /* Mengatur tampilan keseluruhan layar */
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+        }
+
+        /* Kotak kartu di tengah layar */
+        .kartu {
+            background-color: white;
+            padding: 30px 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            width: 100%;
+            max-width: 350px;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        /* Mengatur wadah tombol */
+        .wadah-tombol {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        /* Desain tombol dasar */
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        /* Warna tombol pertama */
+        .tombol-1 {
+            background-color: #ff6b81;
+            color: white;
+        }
+
+        /* Warna tombol kedua */
+        .tombol-2 {
+            background-color: #f1f2f6;
+            color: #2f3542;
+        }
+
+        /* Pesan balasan setelah tombol diklik */
+        #pesan-hasil {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #ff4757;
+            font-size: 16px;
+            min-height: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kartu">
+        <h1>Hai LINAAA!✨</h1>
+        <!-- Ubah pertanyaan di bawah ini -->
+        <p>​Di bawah langit senja yang perlahan meredup, di antara detik waktu yang berjalan begitu tenang tanpa suara, ada sebuah tanya yang sejak tadi bersemayam di dalam dada.
+​Waktu terus berputar, membawa kita pada kesibukan masing-masing. Namun, izinkan aku bertanya dengan sejujur-jujurnya hati pada dirimu malam ini: Di antara lelahnya hari dan sejuta hal yang singgah di pikiranmu, pernahkah bayanganku hadir walau sekelebat, dan... apakah Lina sedang merindukan Rizal? </p>
+
+        <div class="wadah-tombol">
+            <!-- Ubah teks pilihan jawaban di bawah ini -->
+            <button class="tombol-1" onclick="pilihJawaban('Terima kasih banyak ya, Lina, karena sudah memilih untuk jujur pada isi hatimu sendiri di tengah tenangnya malam ini. Sungguh, membaca pengakuan darimu rasanya begitu menghangatkan dada, seolah seluruh lelah yang menumpuk seharian mendadak luruh begitu saja. Mengetahui bahwa di bawah langit yang sama, rindu ini ternyata tidak berjalan sendirian adalah hal terindah yang bisa kudengar hari ini.Jarak dan waktu memang sering kali sibuk menguji kesabaran serta langkah kita masing-masing dalam menjalani hari. Namun, ketahuilah bahwa di sela-sela riuhnya dunia, bayanganmu selalu punya tempat paling tenang, istimewa, dan tak tergantikan di setiap detik pikiranku. Ada begitu banyak cerita kecil yang selalu ingin kubagi bersamamu setiap kali senja mulai turun.Semoga rindu yang kita rawat diam-diam ini kelak lekas menemukan jalan pulang untuk mempertemukan kita kembali dalam dekap hangat senyuman dan tawa. Hingga hari pertemuan itu tiba, tolong jaga dirimu baik-baik di sana, dan mari terus saling menjaga doa terbaik dari tempat kita berdiri sekarang')">Iyaaa, jujur aku sedang merindukan Rizal...</button>
+            <button class="tombol-2" onclick="pilihJawaban('Tidak apa-apa, Lina... sungguh, kamu tidak perlu merasa bersalah atau memaksakan diri untuk merangkai rasa rindu yang belum singgah. Kejujuran yang lahir langsung dari ketenangan hatimu malam ini jauh lebih berharga dan berarti bagiku daripada kata-kata manis yang dipaksakan. Aku sangat menghargai setiap ruang dan perasaan yang sedang kamu jalani saat ini.Yang paling penting dan selalu menjadi doa utamaku dalam setiap sujud serta diam adalah semoga harimu senantiasa dipenuhi kebahagiaan yang utuh. Semoga langkahmu selalu ringan, pikiranmu tenang, dan semesta selalu menghadirkan hal-hal baik yang mampu membuatmu tersenyum lepas tanpa beban sedikit pun di sana.Nikmati saja setiap detik waktu indahmu dengan penuh gembira dan warna bersama orang-orang tersayang di sekitarmu. Biarlah urusan menjaga, merawat, dan menenangkan rasa rindu ini menjadi bagianku sendiri dari kejauhan—tanpa pernah menuntut apa-apa darimu')">Belum, Hari ini aku sedang baik baik saja tanpanya</button>
+        </div>
+
+        <div id="pesan-hasil"></div>
+    </div>
+
+    <script>
+        function pilihJawaban(teksBalasan) {
+            document.getElementById('pesan-hasil').innerText = teksBalasan;
+        }
+    </script>
+
+</body>
+</html>
